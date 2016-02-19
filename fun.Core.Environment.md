@@ -27,3 +27,15 @@ Environment();
 It is the standard constructor, who initializes all variables.
 
 ### methods
+```c#
+public void AddEntity(Entity entity);
+```
+This method is the most important. With it you have the ability to add entities to the environment. It is structured in three parts.
+
+1. Checking if there is an entity with the same name (if it is => ArgumentException)
+
+2. Adding the entity
+
+3. If the environment was already initialized, call the initialize function of the entity, and trigger the `OnEntityAdded(Entity entity)` event for every other entity
+
+I think the purposes should be clear. The last one is little bit special. We just wanted to have the ability to dynamicly add entities, even if it is aleady running. So we inizialize it, because the `Initialize()` Method of the entity will never be called from this moment on. We also wanted to inform all other entities, that a new entity joind the environment, so that they can react properly
