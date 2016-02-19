@@ -17,3 +17,13 @@ So this variable has a more complicated function. There is the Method `Inizializ
 ```c#
 public Entity[] Entities { get { return entities.ToArray(); } }
 ```
+This property is just an interface to access the currently contained entities.
+
+### constructors
+
+```c#
+Environment();
+```
+It is the standard constructor, who initializes all variables.
+
+### methods
