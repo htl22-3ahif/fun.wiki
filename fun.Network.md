@@ -14,6 +14,7 @@ entity starts listening to the high port<br/>
 host creates an environment<br/>
 environment contains<br/>
 => the added entity<br/>
+=> elements, which the client is authorized to update<br/>
 => entities, which the added entity is allowed to perceive (for now)<br/>
 host may decide, which elements are enabled<br/>
 host sends the response<br/>
