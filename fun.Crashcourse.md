@@ -15,3 +15,7 @@ You got what I mean? You can describe every kind of situation, every kind of gam
 
 If you want exactly to know, how the core works, please visit the documentation in its files:<br>
 [[Environment|https://github.com/htl22-3ahif/fun/blob/master/fun.Core/Environment.cs]], [[Entity|https://github.com/htl22-3ahif/fun/blob/master/fun.Core/Entity.cs]], [[Element|https://github.com/htl22-3ahif/fun/blob/master/fun.Core/Element.cs]]
+
+### Basics
+
+Lets continue with the basic elements we provide for you. They mainly contain basic 3D physics like collsition, gravity, movement etc. This is like the behaviour we define. It should be affected by 
